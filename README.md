@@ -1,4 +1,4 @@
-#shopify_CSV_transfer_to_excel
+# shopify_CSV_transfer_to_excel
 
 Shopifyストアのショッピングカートの中身を **ワンクリックでCSVに書き出し**、その内容を **Excelの注文書テンプレートへ自動転記** するための小さなツール群です。「カートに入れる → 注文書の表に手入力し直す」という手作業をなくすのが目的です。
 
